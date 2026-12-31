@@ -31,7 +31,7 @@ Você toca em "garboso" e o dicionário responde "Que tem garbo". O Maducionári
 | fitava-me | **fitar**: fixar a vista em |
 | versta | Antiga medida itinerária russa, equivalente a 500 sájens, cerca de 1,07 km. |
 
-São 172.226 verbetes, reunidos do Wikcionário, do Dicionário Aberto (Cândido de Figueiredo, 1913) e de um glossário próprio.
+São cerca de 173 mil verbetes, reunidos do Wikcionário, do Dicionário Aberto (Cândido de Figueiredo, 1913) e de um glossário próprio.
 
 **Situação em 31/12/2026:** o dicionário está pronto e passa nos testes no computador, mas ainda não foi testado em um Kindle. Os arquivos para baixar entram na [página de versões](https://github.com/thinkmadu/maducionario/releases) depois desse teste. Até lá, dá para [gerar o dicionário](#-gerar-o-dicionário) no seu computador.
 

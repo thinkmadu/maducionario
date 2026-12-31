@@ -31,7 +31,7 @@ You tap "garboso" and the dictionary says "Que tem garbo" (having *garbo*). Madu
 | fitava-me | **fitar**: fixar a vista em |
 | versta | Antiga medida itinerária russa, equivalente a 500 sájens, cerca de 1,07 km. |
 
-It has 172,226 entries from the Portuguese Wiktionary, Dicionário Aberto (Cândido de Figueiredo, 1913) and its own glossary.
+It has about 173,000 entries from the Portuguese Wiktionary, Dicionário Aberto (Cândido de Figueiredo, 1913) and its own glossary.
 
 **Status on 2026-12-31:** the dictionary is ready and passes its tests on a computer, but it has not been tested on a Kindle yet. Downloads will appear on the [releases page](https://github.com/thinkmadu/maducionario/releases) after that test. Until then, you can [build the dictionary](#-build-the-dictionary) yourself.
 
