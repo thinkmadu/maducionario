@@ -204,3 +204,12 @@ def test_sem_kindle_avisa(tmp_path, monkeypatch):
     monkeypatch.setattr(imp.glob, "glob", lambda _: [])
     with pytest.raises(SystemExit, match="Saia do KOReader"):
         imp.achar_tsv(tmp_path)
+
+
+def test_separador_unicode_vindo_do_livro_nao_cria_registro(tmp_path):
+    tsv = tmp_path / "pendentes.tsv"
+    tsv.write_text(
+        "2026-12-31\tversta\t\tfalta\tDom\u2028Casmurro\x0bx\tantes\tdepois\t\n",
+        encoding="utf-8",
+    )
+    assert [d["consulta"] for d in imp.ler_tsv(tsv)] == ["versta"]

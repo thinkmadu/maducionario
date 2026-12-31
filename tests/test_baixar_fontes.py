@@ -37,3 +37,11 @@ def test_soma_diferente_no_wikcionario_so_avisa(origem, tmp_path):
     f = fonte(origem, tmp_path, sha="0" * 64, fixa=False)
     assert bf.baixar(f) == "atualizada"
     assert f.destino.exists()
+
+
+def test_fonte_fixa_trocada_no_disco_e_recusada(origem, tmp_path):
+    f = fonte(origem, tmp_path)
+    bf.baixar(f)
+    f.destino.write_bytes(b"adulterado")
+    with pytest.raises(ValueError, match="SHA-256"):
+        bf.baixar(f)

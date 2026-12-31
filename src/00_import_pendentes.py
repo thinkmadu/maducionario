@@ -209,7 +209,8 @@ remissoes = carregar_modulo("03_resolve_remissoes")
 
 
 def ler_tsv(caminho: Path) -> list[dict]:
-    linhas = caminho.read_text(encoding="utf-8").splitlines()
+    # split("\n"), e não splitlines(): este também quebra em U+2028, que pode vir do livro.
+    linhas = caminho.read_text(encoding="utf-8").split("\n")
     if linhas and linhas[0].startswith("quando\tconsulta"):
         linhas = linhas[1:]
     saida = []
@@ -244,7 +245,7 @@ def ler_importados(caminho: Path) -> set[tuple[str, str]]:
     if not caminho.exists():
         return set()
     saida = set()
-    for l in caminho.read_text(encoding="utf-8").splitlines()[1:]:
+    for l in caminho.read_text(encoding="utf-8").split("\n")[1:]:
         partes = l.split("\t")
         if len(partes) >= 2:
             saida.add((partes[0], partes[1]))
@@ -265,7 +266,7 @@ def acrescentar(caminho: Path, linhas: list[str], cabecalho: str | None = None) 
 def primeira_coluna(caminho: Path, pula_cabecalho: bool = True) -> set[str]:
     if not caminho.exists():
         return set()
-    linhas = caminho.read_text(encoding="utf-8").splitlines()
+    linhas = caminho.read_text(encoding="utf-8").split("\n")
     if pula_cabecalho:
         linhas = linhas[1:]
     return {chave(l.split("\t")[0]) for l in linhas if l.strip()}

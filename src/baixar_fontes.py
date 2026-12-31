@@ -59,6 +59,14 @@ FONTES = (
 def baixar(fonte: Fonte) -> str:
     """Baixa uma fonte e devolve "existente", "baixada" ou "atualizada"."""
     if fonte.destino.exists():
+        if fonte.fixa:
+            with fonte.destino.open("rb") as f:
+                soma_atual = hashlib.file_digest(f, "sha256").hexdigest()
+            if soma_atual != fonte.sha256:
+                raise ValueError(
+                    f"soma SHA-256 inesperada em {fonte.destino}; apague o arquivo"
+                    " e rode de novo"
+                )
         return "existente"
     fonte.destino.parent.mkdir(parents=True, exist_ok=True)
     parcial = fonte.destino.with_name(fonte.destino.name + ".parcial")

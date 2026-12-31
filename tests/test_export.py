@@ -183,3 +183,29 @@ def test_html_verbete_trunca_etimologia_longa():
     v.etimologia = "palavra " * 100
     h = exp.html_verbete(v)
     assert h.endswith("…</small></p>") and len(h) < 400 and html_ok(h)
+
+
+def test_byte_nulo_em_chave_nao_corrompe_os_indices(tmp_path):
+    db = tmp_path / "l.db"
+    con = sqlite3.connect(db)
+    con.executescript(ingest.ESQUEMA)
+    with con:
+        for lid, grafia in ((1, "garbo"), (2, "a\0b")):
+            con.execute(
+                "INSERT INTO lema VALUES (?,?,?,?)",
+                (lid, grafia, grafia, "wikcionario"),
+            )
+            con.execute(
+                "INSERT INTO acepcao (lema_id, origem, ordem, classe, definicao,"
+                " grafia_fonte) VALUES (?, 'wikcionario', 1, 'm.', 'Elegância.', ?)",
+                (lid, grafia),
+            )
+        con.execute(
+            "INSERT INTO variante VALUES (1, ?, 'forma_alternativa', 'wikcionario')",
+            ("garbo\0so",),
+        )
+    con.close()
+    exp.exportar(db, tmp_path / "dist")
+    leitor = LeitorStarDict(tmp_path / "dist" / "maducionario.ifo")
+    for consulta in ("garbo", "ab", "garboso"):
+        assert "Elegância." in leitor.buscar(consulta)[0]

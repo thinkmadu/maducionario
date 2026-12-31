@@ -200,6 +200,8 @@ def entradas(
             if f not in vistas:
                 vistas.add(f)
                 palavras.append(f)
+        # O byte nulo separa os campos do .idx e do .syn: um só corrompe o índice.
+        palavras = list(dict.fromkeys(p.replace("\0", "") for p in palavras))
         yield palavras, html_verbete(v)
 
 

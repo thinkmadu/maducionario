@@ -28,10 +28,10 @@ local Maducionario = WidgetContainer:extend{
 Maducionario.pasta = DataStorage:getDataDir() .. "/maducionario"
 Maducionario.arquivo = Maducionario.pasta .. "/pendentes.tsv"
 
--- Tabulação e quebra de linha quebrariam o TSV: viram espaço.
+-- Tabulação, quebra de linha e outros caracteres de controle quebrariam o TSV: viram espaço.
 function Maducionario.limpar(texto)
     if texto == nil then return "" end
-    texto = tostring(texto):gsub("[\t\r\n]+", " ")
+    texto = tostring(texto):gsub("%c+", " ")
     return (texto:gsub("^%s+", ""):gsub("%s+$", ""))
 end
 
