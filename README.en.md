@@ -33,7 +33,7 @@ You tap "garboso" and the dictionary says "Que tem garbo" (having *garbo*). Madu
 
 It has about 173,000 entries from the Portuguese Wiktionary, Dicionário Aberto (Cândido de Figueiredo, 1913) and its own glossary.
 
-**Status on 2026-12-31:** the dictionary is ready and passes its tests on a computer, but it has not been tested on a Kindle yet. Downloads will appear on the [releases page](https://github.com/thinkmadu/maducionario/releases) after that test. Until then, you can [build the dictionary](#-build-the-dictionary) yourself.
+**Status on 2026-12-31:** version 0.1.0 was tested on a Kindle running KOReader and is on the [releases page](https://github.com/thinkmadu/maducionario/releases). Changes in each version are listed in the [CHANGELOG](CHANGELOG.md) (in Portuguese).
 
 ## 🚀 Installation
 
