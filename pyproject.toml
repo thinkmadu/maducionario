@@ -1,0 +1,22 @@
+[project]
+name = "maducionario"
+version = "0.1.0"
+description = "Gera o Maducionário, dicionário de português em StarDict para ler clássicos no KOReader."
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "pyglossary>=5.0.0",
+    "python-idzip>=0.3.9",
+    "lxml>=5.2.0",
+    "pyyaml>=6.0.1",
+]
+
+[dependency-groups]
+# lupa traz o LuaJIT 2.1, o mesmo motor do KOReader, para testar o plugin.
+dev = [
+    "pytest>=8",
+    "lupa>=2.8",
+    "ruff>=0.14",
+]

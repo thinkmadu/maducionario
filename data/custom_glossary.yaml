@@ -1,0 +1,376 @@
+# Glossário próprio do Maducionário (Fase 3).
+#
+# Cada item é um verbete. Campos obrigatórios: lema, classe, definicao,
+# fonte_contexto, status. Opcionais: etimologia, variantes (lista de grafias
+# que também levam ao verbete), vezes (quantas vezes a palavra foi salva no
+# Kindle, preenchido pelo importador).
+#
+# status: pronto entra no dicionário; status: rascunho espera definição e
+# nunca aparece no popup. O importador (src/00_import_pendentes.py) acrescenta
+# rascunhos no fim deste arquivo, sem reescrever o que já existe.
+
+# ---------------------------------------------------------------- realia russa
+
+- lema: versta
+  classe: substantivo feminino
+  definicao: Antiga medida itinerária russa, equivalente a 500 sájens, cerca de 1,07 km.
+  etimologia: Do russo верста (verstá).
+  variantes: [verste]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: mujique
+  classe: substantivo masculino
+  definicao: Camponês russo; na Rússia imperial, sobretudo o camponês servo, antes da abolição da servidão em 1861.
+  etimologia: Do russo мужик (mujík).
+  variantes: [mujik]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: isbá
+  classe: substantivo feminino
+  definicao: Casa de troncos de madeira típica dos camponeses russos.
+  etimologia: Do russo изба (izbá).
+  variantes: [isba, izba]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: samovar
+  classe: substantivo masculino
+  definicao: Recipiente metálico de origem russa para ferver água para o chá, aquecido por carvão ou lenha num tubo central.
+  etimologia: Do russo самовар, literalmente “o que ferve sozinho”.
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: copeque
+  classe: substantivo masculino
+  definicao: Moeda russa, centésima parte do rublo.
+  etimologia: Do russo копейка (kopéika).
+  variantes: [kopeque, copeca, kopek]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: rublo
+  classe: substantivo masculino
+  definicao: Unidade monetária da Rússia, dividida em cem copeques.
+  etimologia: Do russo рубль (rubl).
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: archin
+  classe: substantivo masculino
+  definicao: Antiga medida russa de comprimento, igual a 16 verchoks, cerca de 71 cm.
+  etimologia: Do russo аршин (archín).
+  variantes: [archine, arshin]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: verchok
+  classe: substantivo masculino
+  definicao: Antiga medida russa de comprimento, a décima sexta parte do archin, cerca de 4,4 cm.
+  etimologia: Do russo вершок (verchók).
+  variantes: [verchoque, vershok]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: sájen
+  classe: substantivo masculino
+  definicao: Antiga medida russa de comprimento, igual a 3 archins, cerca de 2,13 m.
+  etimologia: Do russo сажень (sájen).
+  variantes: [sajen, sazhen]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: dessiatina
+  classe: substantivo feminino
+  definicao: Antiga medida agrária russa, igual a 2.400 sájens quadrados, cerca de 1,09 hectare.
+  etimologia: Do russo десятина (dessiatína).
+  variantes: [deciatina, desiatina]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: pud
+  classe: substantivo masculino
+  definicao: Antiga medida russa de peso, igual a cerca de 16,4 kg.
+  etimologia: Do russo пуд (pud).
+  variantes: [pude, pood]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: tchinóvnik
+  classe: substantivo masculino
+  definicao: Funcionário público da Rússia imperial, com posto numa das 14 classes da Tabela de Patentes criada por Pedro, o Grande, em 1722.
+  etimologia: Do russo чиновник, de чин (tchin, posto).
+  variantes: [tchinovnik, chinovnik]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: kvas
+  classe: substantivo masculino
+  definicao: Bebida russa fermentada, de baixo teor alcoólico, feita de pão de centeio ou de cereais.
+  etimologia: Do russo квас (kvas).
+  variantes: [kwas, cvas]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: troica
+  classe: substantivo feminino
+  definicao: Parelha de três cavalos atrelados lado a lado; o carro ou trenó puxado por ela.
+  etimologia: Do russo тройка (tróika).
+  variantes: [troika]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: barine
+  classe: substantivo masculino
+  definicao: Senhor, patrão; tratamento que camponeses e criados davam ao proprietário de terras ou ao fidalgo.
+  etimologia: Do russo барин (bárin).
+  variantes: [bárin, barin]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: starets
+  classe: substantivo masculino
+  definicao: Monge ancião venerado como mestre e guia espiritual na Igreja Ortodoxa russa.
+  etimologia: Do russo старец (stárets), velho.
+  variantes: [stárets]
+  fonte_contexto: Realia russa nas traduções de Dostoiévski (o stárets Zossima de Os irmãos Karamázov).
+  status: pronto
+
+- lema: zemstvo
+  classe: substantivo masculino
+  definicao: Assembleia eletiva de governo local nas províncias e distritos da Rússia imperial, criada pela reforma de 1864.
+  etimologia: Do russo земство, de земля (zemliá, terra).
+  fonte_contexto: Realia russa nas traduções de Tolstói e Tchékhov.
+  status: pronto
+
+- lema: datcha
+  classe: substantivo feminino
+  definicao: Casa de campo ou de veraneio, na Rússia.
+  etimologia: Do russo дача (dátcha).
+  variantes: [dacha]
+  fonte_contexto: Realia russa nas traduções de Tolstói e Tchékhov.
+  status: pronto
+
+- lema: kibitka
+  classe: substantivo feminino
+  definicao: Carro ou trenó coberto, usado em viagens longas na Rússia.
+  etimologia: Do russo кибитка (kibítka).
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: isvóztchik
+  classe: substantivo masculino
+  definicao: Cocheiro de carro de aluguel, na Rússia.
+  etimologia: Do russo извозчик (izvóztchik).
+  variantes: [izvóztchik, isvoztchik, izvozchik]
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+- lema: gospodin
+  classe: substantivo masculino
+  definicao: Senhor; tratamento formal antes do sobrenome ou do cargo, na Rússia.
+  etimologia: Do russo господин (gospodín).
+  fonte_contexto: Realia russa nas traduções de Gógol, Dostoiévski, Tolstói e Tchékhov.
+  status: pronto
+
+# ---------------------------------------------------------------- Brasil oitocentista
+
+- lema: sege
+  classe: substantivo feminino
+  definicao: Antiga carruagem de duas rodas e um só assento, fechada com cortinas na frente, puxada por animais.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: liteira
+  classe: substantivo feminino
+  definicao: Cadeira coberta, sustentada por dois varais, levada por carregadores (no Brasil, em geral escravizados) ou por animais.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: tílburi
+  classe: substantivo masculino
+  definicao: Carro leve de duas rodas e dois lugares, sem boleia, puxado por um só animal; no Rio oitocentista, também carro de praça.
+  etimologia: Do inglês tilbury, do nome do fabricante.
+  variantes: [tilbury]
+  fonte_contexto: Romance brasileiro do século XIX (Machado de Assis).
+  status: pronto
+
+- lema: vintém
+  classe: substantivo masculino
+  definicao: Antiga moeda de cobre de 20 réis; por extensão, quantia mínima de dinheiro.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: pataca
+  classe: substantivo feminino
+  definicao: Antiga moeda de prata que valia 320 réis.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: cruzado
+  classe: substantivo masculino
+  definicao: Antiga moeda portuguesa que, no Brasil do século XIX, valia 400 réis.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: mil-réis
+  classe: substantivo masculino
+  definicao: Unidade monetária do Brasil até 1942, igual a mil réis e escrita 1$000; mil mil-réis formavam um conto de réis.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: mucama
+  classe: substantivo feminino
+  definicao: Mulher escravizada escolhida para os serviços da casa, para acompanhar a senhora ou servir de ama.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: sinhá
+  classe: substantivo feminino
+  definicao: Senhora; tratamento que os escravizados davam à dona da casa.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: sinhazinha
+  classe: substantivo feminino
+  definicao: A filha do senhor ou da sinhá; tratamento dado à moça da casa.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: iaiá
+  classe: substantivo feminino
+  definicao: Tratamento carinhoso ou respeitoso dado a meninas e moças, sobretudo pelos escravizados.
+  variantes: [yayá]
+  fonte_contexto: Romance brasileiro do século XIX (Machado de Assis, Iaiá Garcia).
+  status: pronto
+
+- lema: ioiô
+  classe: substantivo masculino
+  definicao: Tratamento carinhoso ou respeitoso dado a meninos e rapazes, sobretudo pelos escravizados; masculino de iaiá.
+  variantes: [yoyô]
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: caixeiro
+  classe: substantivo masculino
+  definicao: Empregado de casa comercial que atende no balcão e cuida das vendas.
+  fonte_contexto: Romance brasileiro do século XIX (Machado de Assis, Aluísio Azevedo).
+  status: pronto
+
+- lema: bacharel
+  classe: substantivo masculino
+  definicao: Quem concluiu curso superior, sobretudo de Direito; no Império, título de prestígio social.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: comendador
+  classe: substantivo masculino
+  definicao: Quem recebeu comenda de uma ordem honorífica, como a Ordem da Rosa ou a de Cristo; no Império, título de prestígio.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+- lema: agregado
+  classe: substantivo masculino
+  definicao: Pessoa que vive numa casa de família sem ser parente nem criado, em troca de pequenos serviços ou de favor.
+  fonte_contexto: Romance brasileiro do século XIX (Machado de Assis, José Dias em Dom Casmurro).
+  status: pronto
+
+- lema: sarau
+  classe: substantivo masculino
+  definicao: Reunião festiva à noite em casa particular, com música, dança ou recitação.
+  fonte_contexto: Romance brasileiro do século XIX (Alencar, Machado, Aluísio Azevedo).
+  status: pronto
+
+# ---------------------------------------------------------------- galicismos de época
+
+- lema: soirée
+  classe: substantivo feminino
+  definicao: Reunião social à noite; sarau.
+  etimologia: Do francês soirée.
+  variantes: [soiree]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: toilette
+  classe: substantivo feminino
+  definicao: O ato de arrumar-se e vestir-se; o traje, sobretudo o feminino de cerimônia.
+  etimologia: Do francês toilette.
+  variantes: [toalete]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: chic
+  classe: adjetivo
+  definicao: Elegante, que segue a moda com distinção.
+  etimologia: Do francês chic.
+  variantes: [chique]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: matinée
+  classe: substantivo feminino
+  definicao: Espetáculo ou festa realizada à tarde.
+  etimologia: Do francês matinée.
+  variantes: [matinê, matinee]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: demi-monde
+  classe: substantivo masculino
+  definicao: Meio social à margem da sociedade respeitável, de mulheres sustentadas por homens ricos; o mundo galante.
+  etimologia: Do francês demi-monde, título de peça de Alexandre Dumas Filho (1855).
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: flâneur
+  classe: substantivo masculino
+  definicao: Quem passeia sem destino pelas ruas, observando a cidade.
+  etimologia: Do francês flâneur.
+  variantes: [flaneur]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: boudoir
+  classe: substantivo masculino
+  definicao: Pequeno aposento íntimo e elegante da dona da casa.
+  etimologia: Do francês boudoir.
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: coupé
+  classe: substantivo masculino
+  definicao: Carruagem fechada de quatro rodas e dois lugares.
+  etimologia: Do francês coupé.
+  variantes: [cupê, coupe]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: habitué
+  classe: substantivo masculino
+  definicao: Frequentador assíduo de um lugar.
+  etimologia: Do francês habitué.
+  variantes: [habituê]
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: tête-à-tête
+  classe: substantivo masculino
+  definicao: Conversa ou encontro a sós entre duas pessoas.
+  etimologia: Do francês tête-à-tête, cabeça a cabeça.
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: rendez-vous
+  classe: substantivo masculino
+  definicao: Encontro marcado, sobretudo amoroso.
+  etimologia: Do francês rendez-vous.
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto
+
+- lema: parvenu
+  classe: substantivo masculino
+  definicao: Novo-rico; quem subiu socialmente e ostenta a posição recém-adquirida.
+  etimologia: Do francês parvenu, chegado.
+  fonte_contexto: Galicismo de época na prosa brasileira e nas traduções do século XIX.
+  status: pronto

@@ -1,0 +1,27 @@
+# Segredos
+.env
+.env.*
+*.key
+*.pem
+
+# Python e uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Fontes baixadas e resultado da geração
+data/raw/
+build/
+dist/
+
+# Palavras importadas do aparelho: trazem livros e trechos do que a pessoa lê
+data/kindle/
+data/pendentes_importados.tsv
+data/casos_flexao.tsv
+data/fila_enriquecimento.tsv
+data/test_corpus.txt
+
+.DS_Store
+.ai/
