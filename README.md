@@ -33,7 +33,7 @@ Você toca em "garboso" e o dicionário responde "Que tem garbo". O Maducionári
 
 São cerca de 173 mil verbetes, reunidos do Wikcionário, do Dicionário Aberto (Cândido de Figueiredo, 1913) e de um glossário próprio.
 
-**Situação em 31/12/2026:** o dicionário está pronto e passa nos testes no computador, mas ainda não foi testado em um Kindle. Os arquivos para baixar entram na [página de versões](https://github.com/thinkmadu/maducionario/releases) depois desse teste. Até lá, dá para [gerar o dicionário](#-gerar-o-dicionário) no seu computador.
+**Situação em 31/12/2026:** a versão 0.1.0 foi testada em um Kindle com KOReader e está na [página de versões](https://github.com/thinkmadu/maducionario/releases). O que mudou em cada versão fica no [CHANGELOG](CHANGELOG.md).
 
 ## 🚀 Instalação
 
