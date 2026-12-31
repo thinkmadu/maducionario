@@ -1,0 +1,34 @@
+name: CI
+
+# A lógica e os comandos padrão (uv, ruff e pytest) moram em thinkmadu/automacoes.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  python:
+    name: python
+    uses: thinkmadu/automacoes/.github/workflows/ci-python.yml@main
+    with:
+      install: uv sync --locked --dev
+
+  # Check obrigatório no ruleset: não mude o nome sem atualizar a regra.
+  ci-ok:
+    name: ci-ok
+    if: always()
+    needs: [python]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Conferir os jobs anteriores
+        env:
+          RESULTADO: ${{ needs.python.result }}
+        run: test "$RESULTADO" = success

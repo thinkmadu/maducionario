@@ -1,0 +1,33 @@
+name: Bug
+description: Algo não funciona como deveria. Para falha de segurança, leia antes o SECURITY.md.
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: O que você esperava, o que aconteceu e os passos para repetir.
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Aparelho e versão do KOReader
+      description: Exemplo, Kindle Paperwhite e KOReader v2026.07.1.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado
+      description: Como deve ficar depois do conserto.
+    validations:
+      required: true
+  - type: textarea
+    id: observacoes
+    attributes:
+      label: Observações
+      description: Mensagem de erro e foto da tela, se tiver.
+    validations:
+      required: false

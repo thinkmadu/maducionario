@@ -1,0 +1,33 @@
+name: Tarefa ou recurso
+description: Melhoria, refatoração ou outra tarefa.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: O que está errado ou falta hoje, em uma ou duas frases.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado
+      description: O que muda para quem usa ou mantém o projeto.
+    validations:
+      required: true
+  - type: textarea
+    id: observacoes
+    attributes:
+      label: Observações
+      description: Dependências, links e o que falta verificar.
+    validations:
+      required: false
+  - type: textarea
+    id: dod
+    attributes:
+      label: DoD
+      description: De 2 a 4 itens que dê para verificar, começando com verbo no infinitivo.
+    validations:
+      required: true

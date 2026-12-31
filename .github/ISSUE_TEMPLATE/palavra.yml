@@ -1,0 +1,33 @@
+name: Palavra que falta ou definição ruim
+description: Não precisa saber programar.
+title: "feat: verbete "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: palavra
+    attributes:
+      label: Palavra
+      description: Como aparece no livro.
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Frase e livro
+      description: Só a frase em que ela aparece, com título e autor.
+    validations:
+      required: true
+  - type: textarea
+    id: resposta
+    attributes:
+      label: O que o dicionário respondeu
+      description: Escreva "nada" se a palavra não foi encontrada.
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Sugestão de definição
+      description: Com as suas palavras e a fonte consultada. Não copie de dicionário comercial.
+    validations:
+      required: false
