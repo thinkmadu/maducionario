@@ -126,7 +126,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "lxml", specifier = ">=5.2.0" },
+    { name = "lxml", specifier = ">=6.1.1" },
     { name = "pyglossary", specifier = ">=5.0.0" },
     { name = "python-idzip", specifier = ">=0.3.9" },
     { name = "pyyaml", specifier = ">=6.0.1" },

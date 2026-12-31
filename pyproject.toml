@@ -9,7 +9,7 @@ requires-python = ">=3.12,<3.14"
 dependencies = [
     "pyglossary>=5.0.0",
     "python-idzip>=0.3.9",
-    "lxml>=5.2.0",
+    "lxml>=6.1.1",
     "pyyaml>=6.0.1",
 ]
 
